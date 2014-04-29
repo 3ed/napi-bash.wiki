@@ -1,0 +1,28 @@
+= Arch Linux =
+== Instalacja ==
+Pakiet źródłowy dostępny jest w [https://aur.archlinux.org/packages.php?ID=29368 AUR].
+* Użyj programu typu yaourt:
+  yaourt -S napi-bash
+lub:
+* Pobierz pakiet źródłowy, rozpakuj, wejdź do folderu i wykonaj:
+  makepkg -i -s
+
+== Odinstalowywanie ==
+# Wykonaj polecenie:
+  sudo pacman -Rsc napi-bash
+
+= Kod źródłowy =
+== Instalacja ==
+# Rozpakuj plik ze źródłami
+# Wejdź do folderu: `napi-bash-[wersja]`
+# Uruchom polecenie:
+  sudo make PREFIX="/usr" install
+
+  *Notka* | opcja `PREFIX` jest opcjonalna, domyślna ścieżka to `/usr/local`.
+
+== Odinstalowywanie ==
+# Wejdź do katalogu ze źródłami
+# Wykonaj polecenie:
+  sudo make PREFIX="/usr" uninstall
+
+  *Uwaga* | musisz pamiętać użytą przy instalacji wartość PREFIX.
