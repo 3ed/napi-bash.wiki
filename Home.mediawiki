@@ -3,7 +3,7 @@ Jest to odpowiednik napi.py przepisany do basha i rozszerzony o wiele nowych fun
 * [http://curl.haxx.se curl] - pobieranie archiwum z napi-project (chyba że użytkownik zmieni)
 * [http://p7zip.sourceforge.net/ p7zip] - rozpakowywanie archiwum
 * [https://developer.gnome.org/notification-spec/ libnotify] - przekazywanie złych i dobrych wiadomości (opcjonalne, wymagane dla wersji gui)
-Zobacz też: [[Instalacja]] | [[Integracja]] | [[Changelog]]
+Zobacz też: [[Instalacja]] | [[Integracja]] | [[Changelog]] | [https://github.com/3ed/napi-bash/releases Pobierz wersję]
 
 <img src="https://dl.dropboxusercontent.com/u/22895264/GoogleCode/napi-bash_term.png" alt="Zrzut ekranu z terminalowego okienka"><br>
 <img src="https://dl.dropboxusercontent.com/u/22895264/GoogleCode/napi-bash_notify.png" alt="Zrzut ekranu z przykładem notyfikacji libnotify">
