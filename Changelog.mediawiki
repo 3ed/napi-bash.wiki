@@ -1,5 +1,5 @@
-=0.40 (następna)=
-Następna wersja, gałąź: ''next''.
+=0.40.rc1 (2014-05-12)=
+[https://github.com/3ed/napi-bash/compare/v0.32.0...v0.40.rc1 Szczegółowe porównanie].
 
 =0.32.0 (2014-04-29)=
 * Pliki tymczasowe w XDG_CACHE_HOME zamiast /tmp.
