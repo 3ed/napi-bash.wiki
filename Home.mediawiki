@@ -1,9 +1,15 @@
-Jest to odpowiednik napi.py przepisany do basha i rozszerzony o wiele nowych funkcji, interface ma w GTK/QT (tylko libnotify) lub CLI. Program ten służy do pobierania napisów z [http://www.napiprojekt.pl/ NapiProjektu].. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze wymagania:
+[[Instalacja]] | [[Integracja]] | [[Changelog]] | [https://github.com/3ed/napi-bash/releases Pobierz wersję]
+----
+[http://3ed.github.io/napi-bash/ Napi-bash] służy do pobierania napisów z [http://www.napiprojekt.pl/ NapiProjektu].. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze wymagania:
 * [http://www.gnu.org/software/bash/bash.html bash] - interpretator skryptu
-* [http://curl.haxx.se curl] - pobieranie archiwum z napi-project (chyba że użytkownik zmieni)
-* [http://p7zip.sourceforge.net/ p7zip] - rozpakowywanie archiwum
-* [https://developer.gnome.org/notification-spec/ libnotify] - przekazywanie złych i dobrych wiadomości (opcjonalne, wymagane dla wersji gui)
-Zobacz też: [[Instalacja]] | [[Integracja]] | [[Changelog]] | [https://github.com/3ed/napi-bash/releases Pobierz wersję]
+* [http://curl.haxx.se curl] - pobieranie plików (chyba że użytkownik zmieni)
+* [http://p7zip.sourceforge.net/ p7zip] - rozpakowywanie archiwum z napisami
+* [http://www.gnu.org/software/coreutils coreutils] - narzędzia:
+** md5sum - generowanie sum kontrolnych
+** dd - wczytywanie określonego fragmentu pliku
 
-<img src="https://dl.dropboxusercontent.com/u/22895264/GoogleCode/napi-bash_term.png" alt="Zrzut ekranu z terminalowego okienka"><br>
-<img src="https://dl.dropboxusercontent.com/u/22895264/GoogleCode/napi-bash_notify.png" alt="Zrzut ekranu z przykładem notyfikacji libnotify">
+Opcjonalnie:
+* [https://developer.gnome.org/notification-spec/ libnotify] - notyfikacje systemowe
+* [http://subotage.sourceforge.net/ subotage] - konwertowanie formatu napisów
+* [http://www.gnu.org/software/libc glibc] - narzędzia:
+** iconv - konwertowanie kodowania plików
