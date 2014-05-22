@@ -1,15 +1,15 @@
-Menu: [http://3ed.github.io/napi-bash/ Strona projektu] | [https://github.com/3ed/napi-bash/releases Pobierz] | [[Instalacja]] | [[Integracja]] | [[Changelog]]
+Mapa: [http://3ed.github.io/napi-bash/ Strona projektu] | [https://github.com/3ed/napi-bash/releases Pobierz] | [[Instalacja]] | [[Integracja]] | [[Changelog]]
 
 Napi-bash służy do pobierania napisów z [http://www.napiprojekt.pl/ NapiProjektu].. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze wymagania:
 * [http://www.gnu.org/software/bash/bash.html bash] - interpretator skryptu
 * [http://curl.haxx.se curl] - pobieranie plików (chyba że użytkownik zmieni)
 * [http://p7zip.sourceforge.net/ p7zip] - rozpakowywanie archiwum z napisami
-* [http://www.gnu.org/software/coreutils coreutils] - narzędzia: ''md5sum'', ''cat'', dd, unlink, rm
-* [http://www.gnu.org/software/findutils findutils] - narzędzia: find (przeszukiwanie folderów)
+* [http://www.gnu.org/software/coreutils coreutils] - narzędzia: '''md5sum''', '''cat''', '''dd''', '''unlink''', '''rm'''
+* [http://www.gnu.org/software/findutils findutils] - narzędzia: '''find''' (przeszukiwanie folderów)
 
 Opcjonalnie:
 * [https://developer.gnome.org/notification-spec/ libnotify] - powiadomienia systemowe
 * [http://www.gnu.org/software/sed sed] - opcja subeol_conv, konwertowanie znaku końca linii między dos/unix
 * [http://subotage.sourceforge.net/ subotage] - opcja subfmt_conv, konwertowanie formatu napisów
 ** (przynajmniej jedno) [http://www.ffmpeg.org/ ffmpeg], [http://mediaarea.net/en/MediaInfo mediainfo], [http://www.mplayerhq.hu/ mplayer], [http://mpv.io/ mpv] - wczytanie informacji o ilości klatek na sekundę, jeżeli to wbudowane w subotage zawiedzie...
-* [http://www.gnu.org/software/libc glibc] - narzędzia: iconv (opcja subcp_conv, konwertowanie kodowania znaków)
+* [http://www.gnu.org/software/libc glibc] - narzędzia: '''iconv''' (opcja subcp_conv, konwertowanie kodowania znaków)
