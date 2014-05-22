@@ -11,5 +11,6 @@ Napi-bash służy do pobierania napisów z [http://www.napiprojekt.pl/ NapiProje
 Opcjonalnie:
 * [https://developer.gnome.org/notification-spec/ libnotify] - notyfikacje systemowe
 * [http://subotage.sourceforge.net/ subotage] - konwertowanie formatu napisów
+** (przynajmniej jedno) [http://www.ffmpeg.org/ ffmpeg], [http://mediaarea.net/en/MediaInfo mediainfo], [http://www.mplayerhq.hu/ mplayer], [http://mpv.io/ mpv] - wczytanie informacji o ilości klatek na sekundę, jeżeli to wbudowane w subotage zawiedzie...
 * [http://www.gnu.org/software/libc glibc] - narzędzia:
 ** iconv - konwertowanie kodowania plików
