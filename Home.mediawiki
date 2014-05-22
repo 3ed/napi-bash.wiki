@@ -4,7 +4,7 @@ Napi-bash służy do pobierania napisów z [http://www.napiprojekt.pl/ NapiProje
 * [http://www.gnu.org/software/bash/bash.html bash] - interpretator skryptu
 * [http://curl.haxx.se curl] - pobieranie plików (chyba że użytkownik zmieni)
 * [http://p7zip.sourceforge.net/ p7zip] - rozpakowywanie archiwum z napisami
-* [http://www.gnu.org/software/coreutils coreutils] - narzędzia: md5sum, cat, dd, unlink, rm
+* [http://www.gnu.org/software/coreutils coreutils] - narzędzia: ''md5sum'', ''cat'', dd, unlink, rm
 * [http://www.gnu.org/software/findutils findutils] - narzędzia: find (przeszukiwanie folderów)
 
 Opcjonalnie:
