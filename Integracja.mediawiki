@@ -7,6 +7,22 @@ Zrób link, np. poleceniem:
   ln -s "$(which napi-bash)" ~/.local/share/nautilus/scripts/
 Gotowe..
 
+=Nemo=
+==Skrypt==
+Utwórz plik
+  $HOME/.local/share/nemo/actions/napi-bash.nemo_action
+o następującej treści:
+<pre>
+[Nemo Action]
+Name=Pobierz napisy
+Comment=Pobierz napisy z NapiProjektu
+
+Exec=napi-bash -s=1 "%F"
+Selection=Any
+
+Mimetypes=inode/directory;video/*;
+</pre>
+
 =Thunar=
 ==Czynność==
 Z menu wybierz '''''Edycja''''' i '''''Czynność'''''. W nowym oknie przyciśnij ikonę z plusem, zobaczysz okno o nazwie ''Nowa czynność''. Wystarczy że wstawisz:
