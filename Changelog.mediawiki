@@ -1,3 +1,9 @@
+=0.50.rc1 (2014-06-20)=
+[https://github.com/3ed/napi-bash/compare/v0.43.rc2...v0.50.rc1 Szczegółowe porównanie].
+
+=0.43.rc2 (2014-05-29)=
+[https://github.com/3ed/napi-bash/compare/v0.43.rc1...v0.43.rc2 Szczegółowe porównanie].
+
 =0.43.rc1 (2014-05-27)=
 [https://github.com/3ed/napi-bash/compare/v0.42.rc1...v0.43.rc1 Szczegółowe porównanie].
 
