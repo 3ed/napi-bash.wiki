@@ -1,4 +1,6 @@
 # Menadżery plików
+[[Nautilus|Integracja#nautilus]] | [[Nemo|Integracja#nemo]] | [[Thunar|Integracja#thunar]] | [[Midnight Commander|Integracja#midnight-commander]]
+
 ## Nautilus
 ### Akcja
 Zainstaluj pakiet [nautilus-actions](http://www.nautilus-actions.org/), uruchom aplikację `Nautilus-Actions Configuration Tool` i zaimportuj [ten plik](http://napi-bash.googlecode.com/files/62b2e80c-ea3c-4d22-bf7d-eed51851caa4.desktop)...
