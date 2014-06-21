@@ -1,4 +1,8 @@
+Metoda instalacji: [Dystybucja](#dystrybucje) | [Kod źródłowy](#kod-źródłowy)
+
 # Dystrybucje
+[Arch Linux](#arch-linux)
+
 ## Arch Linux
 ### Instalacja
 Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages.php?ID=29368).
