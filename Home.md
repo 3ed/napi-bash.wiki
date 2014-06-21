@@ -1,4 +1,3 @@
-***
 Mapa: [Strona projektu](http://3ed.github.io/napi-bash/) | [Pobierz](https://github.com/3ed/napi-bash/) | [[Instalacja]] | [[Integracja]] | [[Changelog]]
 ***
 
