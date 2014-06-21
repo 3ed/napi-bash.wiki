@@ -17,7 +17,6 @@
 > **Uwaga** | musisz pamiętać użytą przy instalacji wartość PREFIX.
 
 # Dystrybucje Linuksa
-**Dystrybucje:**
 - [Arch Linux](#arch-linux)
 
 ## Arch Linux
