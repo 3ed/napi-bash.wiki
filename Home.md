@@ -1,7 +1,6 @@
 Mapa: [Strona projektu](http://3ed.github.io/napi-bash/) | [Pobierz](https://github.com/3ed/napi-bash/) | [[Instalacja]] | [[Integracja]] | [[Changelog]]
-***
 
-**Napi-bash** służy do pobierania napisów z [NapiProjektu](http://www.napiprojekt.pl/).. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze **wymagania**:
+**Napi-bash** służy do pobierania napisów z [NapiProjektu](http://www.napiprojekt.pl/).. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze wymagania:
 - [bash](http://www.gnu.org/software/bash/bash.html) - interpretator skryptu
 - [curl](http://curl.haxx.se) - pobieranie plików (chyba że użytkownik ustawi inny)
 - [p7zip](http://p7zip.sourceforge.net/) - rozpakowywanie archiwum z napisami
