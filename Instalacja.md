@@ -3,14 +3,14 @@
 - [Dystybucje Linuksa](#dystrybucje-linuksa)
 
 # Kod źródłowy
-## Instalacja
+### Instalacja
 1. Rozpakuj plik ze źródłami
 2. Wejdź do folderu: `napi-bash-[wersja]`
 3. Uruchom polecenie: `sudo make PREFIX="/usr" install`
 
 > **Notka** | opcja `PREFIX` jest opcjonalna, domyślna ścieżka to `/usr/local`.
 
-## Odinstalowywanie
+### Odinstalowywanie
 1. Wejdź do katalogu ze źródłami
 2. Wykonaj polecenie: `sudo make PREFIX="/usr" uninstall`
 
