@@ -1,5 +1,5 @@
 # Menadżery plików
-[[Nautilus|Integracja#nautilus]] | [[Nemo|Integracja#nemo]] | [[Thunar|Integracja#thunar]] | [[Midnight Commander|Integracja#midnight-commander]]
+[Nautilus](#nautilus) | [Nemo](#nemo) | [Thunar](#thunar) | [Midnight Commander](#midnight-commander)
 
 ## Nautilus
 ### Akcja
