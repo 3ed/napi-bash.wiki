@@ -1,22 +1,56 @@
 # 0.50.rc1 (2014-06-20)
+Główne cele 0.50.x: optymalizacja, stabilność
+- mozliwość sourcowania (używania jako "biblioteki" ale niezalecane aż do momentu instalowania się z man(3))
+- możliwość określenia rozmiaru od/do dla plików filmowych (opcje: `--le`, `--ge`)
+- autoryzaja hasłem do napiprojektu (opcje: `auth_nick`, `auth_pass`, `auth_login`, `--login`)
+- nowy format `videoext`
+- nowa opcja `videoext_match` określa kiedy filtrować, a kiedy dodać tak jak jest
+- przywrócenie `ARGV__bad_args` które jakimś cudem kiedyś zostało wyłączone
+- `cat` zastąpione przez `cp`
+- `subfmt_supported` zastąpione przez `subfmt_ext`
+- optymalizacja:
+  - usunięcie dużej ilości subshell-i (mocne przyśpieszenie)
+  - dla subext_autodetect: zastąpienie subotage własnym detektorem (mocne przyśpieszenie)
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.43.rc2...v0.50.rc1).
 
 # 0.43.rc2 (2014-05-29)
+- wykrywanie fps wpierw z pliku z filmem (czasami w napisach jest podany zły fps)
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.43.rc1...v0.43.rc2).
 
 # 0.43.rc1 (2014-05-27)
+- dopełnienia dla bash i zsh
+- nowa opcja: `subext_prefix`, `--config`
+- uruchamianie opcji `--debug` wcześniej, tak by zbierać więcej informacji
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.42.rc1...v0.43.rc1).
 
 # 0.42.rc1 (2014-05-22)
+- nowa opcja: `subfmt_lasting_time`
+- pobieranie fps z pliku z filmem, gdy niemożliwe z pliku z napisami
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.41.rc1...v0.42.rc1).
 
 # 0.41.rc1 (2014-05-15)
+- nowa opcja: `subeol_conv`
+- przekierowanie np: `napi-bash | cat` tworzy niesformatowany output (można zmienić opcją `-c`)
+- poprawki
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.40.rc2...v0.41.rc1).
 
 # 0.40.rc2 (2014-05-13)
+- poprawki
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.40.rc1...v0.40.rc2).
 
 # 0.40.rc1 (2014-05-12)
+Główny cel 0.40.x: rozbudowanie, przebudowanie
+- nowe opcje: `subfmt_conv`, `subext_autodetect` i `--depth`
+- lepsza obsługa typu boolean
+- spora część kodu przeprojektowana
+- poprawki
+
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.32.0...v0.40.rc1).
 
 # 0.32.0 (2014-04-29)
