@@ -1,22 +1,22 @@
-**Menadżery plików:**
+# Menadżery plików
 - [Nautilus](#nautilus)
 - [Nemo](#nemo)
 - [Thunar](#thunar)
 - [Midnight Commander](#midnight-commander)
 
-# Nautilus
-## Akcja
+## Nautilus
+### Akcja
 Zainstaluj pakiet [nautilus-actions](http://www.nautilus-actions.org/), uruchom aplikację `Nautilus-Actions Configuration Tool` i zaimportuj [ten plik](http://napi-bash.googlecode.com/files/62b2e80c-ea3c-4d22-bf7d-eed51851caa4.desktop)...
 
-## Skrypt
+### Skrypt
 Zrób link, np. poleceniem:
 ```bash
 ln -s "$(which napi-bash)" ~/.local/share/nautilus/scripts/
 ```
 Gotowe..
 
-# Nemo
-## Akcja
+## Nemo
+### Akcja
 Utwórz plik
 ```bash
 $HOME/.local/share/nemo/actions/napi-bash.nemo_action
@@ -33,8 +33,8 @@ Selection=Any
 Mimetypes=inode/directory;video/*;
 ```
 
-# Thunar
-## Czynność
+## Thunar
+### Czynność
 Z menu wybierz **Edycja** i **Czynność**. W nowym oknie przyciśnij ikonę z plusem, zobaczysz okno o nazwie ***Nowa czynność***. Wystarczy że wstawisz:
 - Karta: ***Ogólne***
   - **Nazwa:** `Pobierz napisy`
@@ -47,8 +47,8 @@ Z menu wybierz **Edycja** i **Czynność**. W nowym oknie przyciśnij ikonę z p
 
 Wiadomo.. **OK**, **Zamknij** i gotowe..
 
-# Midnight Commander
-## Menu użytkownika
+## Midnight Commander
+### Menu użytkownika
 Z głównego menu wybierz **Polecenia** i **Zmodyfikuj plik menu**. Konfiguracja menu zostanie wyświetlona w edytorze, doklej to gdzieś:
 ```bash
 s       Pobierz napisy
