@@ -1,4 +1,6 @@
-**Metoda instalacji:** [Kod źródłowy](#kod-źródłowy) | [Dystybucja Linuksa](#dystrybucje-linuksa)
+**Metoda instalacji:** 
+- [Kod źródłowy](#kod-źródłowy) 
+- [Dystybucje Linuksa](#dystrybucje-linuksa)
 
 # Kod źródłowy
 ## Instalacja
@@ -15,7 +17,8 @@
 > **Uwaga** | musisz pamiętać użytą przy instalacji wartość PREFIX.
 
 # Dystrybucje Linuksa
-**Dystrybucje:** [Arch Linux](#arch-linux)
+**Dystrybucje:**
+- [Arch Linux](#arch-linux)
 
 ## Arch Linux
 ### Instalacja
