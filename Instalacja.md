@@ -1,16 +1,4 @@
-Metoda instalacji: [Dystybucja](#dystrybucje) | [Kod źródłowy](#kod-źródłowy)
-
-# Dystrybucje
-[Arch Linux](#arch-linux)
-
-## Arch Linux
-### Instalacja
-Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages.php?ID=29368).
-- Użyj programu typu yaourt: `yaourt -S napi-bash`
-- Lub pobierz pakiet źródłowy, rozpakuj, wejdź do folderu i wykonaj: `makepkg -i -s`
-
-### Odinstalowywanie
-- Wykonaj polecenie: `sudo pacman -Rsc napi-bash`
+Metoda instalacji: [[Kod źródłowy](#kod-źródłowy) | Dystybucja Linuksa](#dystrybucja-linuksa)
 
 # Kod źródłowy
 ## Instalacja
@@ -25,3 +13,15 @@ Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages.php
 2. Wykonaj polecenie: `sudo make PREFIX="/usr" uninstall`
 
 > **Uwaga** | musisz pamiętać użytą przy instalacji wartość PREFIX.
+
+# Dystrybucje Linuksa
+Dystrybucje: [Arch Linux](#arch-linux)
+
+## Arch Linux
+### Instalacja
+Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages.php?ID=29368).
+- Użyj programu typu yaourt: `yaourt -S napi-bash`
+- Lub pobierz pakiet źródłowy, rozpakuj, wejdź do folderu i wykonaj: `makepkg -i -s`
+
+### Odinstalowywanie
+- Wykonaj polecenie: `sudo pacman -Rsc napi-bash`
