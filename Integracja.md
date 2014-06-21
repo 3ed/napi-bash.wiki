@@ -11,7 +11,7 @@ ln -s "$(which napi-bash)" ~/.local/share/nautilus/scripts/
 Gotowe..
 
 ## Nemo
-### Skrypt
+### Akcja
 Utwórz plik
 ```bash
 $HOME/.local/share/nemo/actions/napi-bash.nemo_action
