@@ -1,16 +1,18 @@
 # 0.50.rc1 (2014-06-20)
-Główne cele 0.50.x: optymalizacja, stabilność
-- mozliwość sourcowania (używania jako "biblioteki" ale niezalecane aż do momentu instalowania się z man(3))
+Główne cele 0.50.x: optymalizacja, stabilność, ku 1.x
+- mozliwość source-owania (niezalecane aż do momentu, gdy `make install` zacznie instalować `man(3)`)
 - możliwość określenia rozmiaru od/do dla plików filmowych (opcje: `--le`, `--ge`)
 - autoryzaja hasłem do napiprojektu (opcje: `auth_nick`, `auth_pass`, `auth_login`, `--login`)
 - nowy format `videoext`
 - nowa opcja `videoext_match` określa kiedy filtrować, a kiedy dodać tak jak jest
-- przywrócenie `ARGV__bad_args` które jakimś cudem kiedyś zostało wyłączone
-- `cat` zastąpione przez `cp`
-- `subfmt_supported` zastąpione przez `subfmt_ext`
+- częściowe przywrócenie `ARGV__bad_args` które jakimś cudem kiedyś zostało wyłączone
+- w kodzie: `cat` zastąpione przez `cp`
+- w konfiguracji: `subfmt_supported` zastąpione przez `subfmt_ext`
 - optymalizacja:
   - usunięcie dużej ilości subshell-i (mocne przyśpieszenie)
   - dla subext_autodetect: zastąpienie subotage własnym detektorem (mocne przyśpieszenie)
+- poprawki
+- inne
 
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.43.rc2...v0.50.rc1).
 
@@ -23,12 +25,13 @@ Główne cele 0.50.x: optymalizacja, stabilność
 - dopełnienia dla bash i zsh
 - nowa opcja: `subext_prefix`, `--config`
 - uruchamianie opcji `--debug` wcześniej, tak by zbierać więcej informacji
+- opcja `--debug` nie nadpisuje pliku chyba że ten ma rozszerzenie `.nb_debug`
 
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.42.rc1...v0.43.rc1).
 
 # 0.42.rc1 (2014-05-22)
 - nowa opcja: `subfmt_lasting_time`
-- pobieranie fps z pliku z filmem, gdy niemożliwe z pliku z napisami
+- dodanie wykrywania fps z pliku z filmem
 
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.41.rc1...v0.42.rc1).
 
@@ -46,7 +49,7 @@ Główne cele 0.50.x: optymalizacja, stabilność
 
 # 0.40.rc1 (2014-05-12)
 Główny cel 0.40.x: rozbudowanie, przebudowanie
-- nowe opcje: `subfmt_conv`, `subext_autodetect` i `--depth`
+- nowe opcje: `subfmt_conv`, `subext_autodetect`, `--colors`, `--depth`, `--debug`
 - lepsza obsługa typu boolean
 - spora część kodu przeprojektowana
 - poprawki
