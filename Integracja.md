@@ -1,4 +1,4 @@
-# Menadżery plików
+**Menadżery plików:**
 - [Nautilus](#nautilus)
 - [Nemo](#nemo)
 - [Thunar](#thunar)
