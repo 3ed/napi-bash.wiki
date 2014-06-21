@@ -5,7 +5,7 @@ Główne cele 0.50.x: optymalizacja, stabilność, ku 1.x
 - autoryzaja hasłem do napiprojektu (opcje: `auth_nick`, `auth_pass`, `auth_login`, `--login`)
 - nowy format `videoext`
 - nowa opcja `videoext_match` określa kiedy filtrować, a kiedy dodać tak jak jest
-- częściowe przywrócenie `ARGV__bad_args` które jakimś cudem kiedyś zostało wyłączone
+- częściowe przywrócenie `ARGV__bad_args()` które jakimś cudem kiedyś zostało wyłączone
 - w kodzie: `cat` zastąpione przez `cp`
 - w konfiguracji: `subfmt_supported` zastąpione przez `subfmt_ext`
 - optymalizacja:
