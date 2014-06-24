@@ -1,3 +1,7 @@
+# 0.50.0 (2014-06-24)
+- aktualizacja manuali
+- poprawki
+
 # 0.50.rc1 (2014-06-20)
 Główne cele 0.50.x: optymalizacja, stabilność, ku 1.x
 - mozliwość source-owania (niezalecane aż do momentu, gdy `make install` zacznie instalować `man(3)`)
