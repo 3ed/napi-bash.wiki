@@ -2,6 +2,8 @@
 - aktualizacja manuali
 - poprawki
 
+[Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.50.rc1...v0.50.0).
+
 # 0.50.rc1 (2014-06-20)
 Główne cele 0.50.x: optymalizacja, stabilność, ku 1.x
 - mozliwość source-owania (niezalecane aż do momentu, gdy `make install` zacznie instalować `man(3)`)
