@@ -31,4 +31,4 @@ Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages/nap
 
 ## Debian/Ubuntu
 [Repozytorium launchpad/~mati75](https://launchpad.net/~mati75/+archive/lubuntu)
-> Na dzień dzisiejszy (*24 cze 2014*) dostępna jest tylko starsza wersja: `0.31.1`
+> **Uwaga** | Na dzień dzisiejszy (*24 cze 2014*) dostępna jest tylko starsza wersja: `0.31.1`
