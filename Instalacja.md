@@ -30,6 +30,5 @@ Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages/nap
 - Wykonaj polecenie: `sudo pacman -Rsc napi-bash`
 
 ## Debian/Ubuntu
-### Repozytorium Lubuntu
 [Repozytorium launchpad/~mati75](https://launchpad.net/~mati75/+archive/lubuntu)
 > Na dzień dzisiejszy (*24 cze 2014*) dostępna jest tylko starsza wersja: `0.31.1`
