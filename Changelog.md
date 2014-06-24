@@ -99,7 +99,7 @@ Główny cel 0.40.x: rozbudowanie, przebudowanie
 - Naprawiono błąd [google#1](http://code.google.com/p/napi-bash/issues/detail?id=1)
 - Opcja `-m` została zastąpiona manualem systemowym
 
-> Migracja hostingu (2012-11-13), poprzedni: http://csk.pl/~kas/?n=Skrypty.Gnapi-bash (*link nie działa*)
+> Migracja hostingu (2012-11-13), poprzedni: http://csk.pl/~kas/?n=Skrypty.Gnapi-bash (*przekierowanie*)
 
 # 0.30.0rc3 (2012-11-12)
 - **Poprawiono:** argument `-h` (opcja pomocy) działa tak jak `--help`
