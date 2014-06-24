@@ -21,7 +21,7 @@
 
 ## Arch Linux
 ### Instalacja
-Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages.php?ID=29368).
+Pakiet źródłowy dostępny jest w [AUR](https://aur.archlinux.org/packages/napi-bash/).
 - Użyj programu typu yaourt: `yaourt -S napi-bash`
 - Lub pobierz pakiet źródłowy, rozpakuj, wejdź do folderu i wykonaj: `makepkg -i -s`
 
