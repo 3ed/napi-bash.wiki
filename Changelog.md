@@ -1,3 +1,15 @@
+# 0.50.1 (2014-06-28)
+- poprawki
+- literówki
+- aktualizacja dokumentacji
+- dodanie kompatybilności z mpv w wersji **0.4**.x
+
+> - **Uwaga** | Aby ustawić **kompatybilność z poprzednią wersją mpv**
+>   - Przy instalacji: do `make install` dodaj `MPV_VERSION=0.3`
+>   - Poprzez plik konfiguracyjny: dodaj `fps_detect_mpv_version=0.3`
+
+[Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.50.0...v0.50.1).
+
 # 0.50.0 (2014-06-24)
 - aktualizacja manuali
 - poprawki
