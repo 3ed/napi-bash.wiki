@@ -1,5 +1,5 @@
 # 0.50.2 (2014-07-08)
-- poprawka dla błędu github#1
+- poprawka dla błędu: [github#1](https://github.com/3ed/napi-bash/issues/1)
 - poprawka dla ffmpeg
 
 [Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.50.1...v0.50.2).
