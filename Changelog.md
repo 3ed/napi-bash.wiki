@@ -1,3 +1,9 @@
+# 0.50.3 (2014-07-09)
+- poprawki
+- optymalizacje
+
+[Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.50.2...v0.50.3).
+
 # 0.50.2 (2014-07-08)
 - poprawka dla błędu: [github#1](https://github.com/3ed/napi-bash/issues/1)
 - poprawka dla ffmpeg
