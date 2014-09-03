@@ -1,3 +1,13 @@
+# 1.0.0 (2014-09-02)
+- Zmiana numeracji wersji: 0.xy.z -> x.y.z (zaczynając od 1.0.0)
+- Notyfikacje, obsługa: growl, growlforwindows i terminal-notifier
+- Zamiana sed na dos2unix (lepsza przenośność)
+- opcje: `notifications_*`
+- przebudowa systemu powiadamiania i podstawiania dla tagów
+- optymalizacje
+
+[Szczegółowe porównanie](https://github.com/3ed/napi-bash/compare/v0.50.3...v1.0.0)
+
 # 0.50.3 (2014-07-09)
 - poprawki
 - optymalizacje
