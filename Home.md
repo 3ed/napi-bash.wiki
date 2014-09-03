@@ -1,17 +1,26 @@
 Mapa: [Strona projektu](http://3ed.github.io/napi-bash/) | [Pobierz](https://github.com/3ed/napi-bash/) | [[Instalacja]] | [[Integracja]] | [[Changelog]]
 
-**Napi-bash** służy do pobierania napisów z [NapiProjektu](http://www.napiprojekt.pl/).. Założenia programu to prostota, lekkość, szybkość, jak najmniejsze wymagania:
-- interpretator skryptu
+## Napi-bash
+...służy do pobierania napisów z [NapiProjektu](http://www.napiprojekt.pl/). Założenia programu to prostota, lekkość, szybkość, przenośność, jak najmniejsze wymagania, a przy tym możliwość wpływania i rozszerzania...
+
+## Rozwiązywanie zależności
+czyli **instalacja brakujących programów**:
+- GNU/Linux - *Twój menadżer pakietów*,
+- MacOSX - [homebrew](http://brew.sh/),
+- Windows - [cygwin](https://www.cygwin.com/)
+
+## Zależności wymagane
+- interpretator skryptu:
   - [bash](http://www.gnu.org/software/bash/bash.html) >= 4.1
 - pobieranie plików:
   - [curl](http://curl.haxx.se) ***(można zmienić)***
-- rozpakowywanie archiwum z napisami
+- rozpakowywanie archiwum z napisami:
   - [p7zip](http://p7zip.sourceforge.net/)
 - reszta:
   - [coreutils](http://www.gnu.org/software/coreutils) - narzędzia: **md5sum**, **cp**, **dd**, **unlink**, **rm**, **realpath**
   - [findutils](http://www.gnu.org/software/findutils) - narzędzia: **find** (przeszukiwanie folderów)
 
-Opcjonalnie:
+## Zależności opcjonalnie
 - powiadomienia systemowe: ***(wystarczy tylko jeden)***
   - [libnotify](https://developer.gnome.org/notification-spec/) - Linux / BSD / Unix
   - [terminal-notifier](https://github.com/alloy/terminal-notifier) - MacOSX
@@ -27,7 +36,3 @@ Opcjonalnie:
   - [mpv](http://mpv.io/)
 - opcja `subcp_conv`, konwertowanie kodowania znaków
   - [glibc](http://www.gnu.org/software/libc) - narzędzia: **iconv**
-
-Wypełnienie zależności:
-- MacOSX: [homebrew](http://brew.sh/),
-- Windows: [cygwin](https://www.cygwin.com/)
