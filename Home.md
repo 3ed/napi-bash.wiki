@@ -6,7 +6,7 @@ Mapa: [Strona projektu](http://3ed.github.io/napi-bash/) | [Pobierz](https://git
 ## Rozwiązywanie zależności
 czyli **instalacja brakujących programów**:
 - GNU/Linux - *Twój menadżer pakietów*,
-- MacOSX - [homebrew](http://brew.sh/),
+- MacOSX - [homebrew](http://brew.sh/index_pl.html),
 - Windows - [cygwin](https://www.cygwin.com/)
 
 ## Zależności wymagane
