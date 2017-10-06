@@ -6,9 +6,9 @@
 ### Instalacja
 1. Rozpakuj plik ze źródłami
 2. Wejdź do folderu: `napi-bash-[wersja]`
-3. Uruchom polecenie: `autoreconf -i -f`
-4. Uruchom polecenie: `./configure`
-4. Uruchom polecenie: `sudo make install`
+3. Uruchom polecenie: `sudo make PREFIX="/usr" install`
+
+> **Notka** | opcja `PREFIX` jest opcjonalna, domyślna ścieżka to `/usr/local`.
 
 ### Odinstalowywanie
 1. Wejdź do katalogu ze źródłami
