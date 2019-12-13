@@ -1,0 +1,8 @@
+- [Caja (Mate)](#caja-mate)
+- [Dolphin (KDE/Plasma)](#dolphin-kdeplasma)
+- [Nautilus (Gnome)](#nautilus-gnome)
+- [Nemo (Cinnamon)](#nemo-cinnamon)
+- [Pcmanfm (LXDE)](#pcmanfm-lxde)
+- [Thunar (XFCE)](#thunar-xfce)
+- [Midnight Commander](#midnight-commander)
+- [FileManager-Actions](#filemanager-actions)
