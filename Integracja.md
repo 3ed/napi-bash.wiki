@@ -1,27 +1,59 @@
 **Menadżery plików:**
-- [Nautilus](#nautilus)
-- [Nemo](#nemo)
-- [Thunar](#thunar)
+- [Caja (Mate)](#caja-mate)
+- [Dolphin (KDE/Plasma)](#dolphin-kdeplasma)
+- [Nautilus (Gnome)](#nautilus-gnome)
+- [Nemo (Cinnamon)](#nemo-cinnamon)
+- [Pcmanfm (LXDE)](#pcmanfm-lxde)
+- [Thunar (XFCE)](#thunar-xfce)
 - [Midnight Commander](#midnight-commander)
+- [FileManager-Actions](#filemanager-actions)
 
-## Nautilus
-### Akcja
-Zainstaluj pakiet [nautilus-actions](http://www.nautilus-actions.org/), uruchom aplikację `Nautilus-Actions Configuration Tool` i zaimportuj [ten plik](http://napi-bash.googlecode.com/files/62b2e80c-ea3c-4d22-bf7d-eed51851caa4.desktop)...
+## Caja (Mate)
+### Jako akcja
+Przejdz do [FileManager-Actions](#filemanager-actions).
 
-### Skrypt
+### Jako skrypt
+Zrób link, np. poleceniem:
+```bash
+ln -s "$(which napi-bash)" ~/.config/caja/scripts/
+```
+Gotowe..
+
+## Dolphin (KDE/Plasma)
+Utwórz plik `~/.local/share/kservices5/ServiceMenus/napi-bash.desktop` z taką zawartością:
+
+``` ini
+[Desktop Entry]
+Type=Service
+Icon=document
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=inode/directory;video/*;
+Actions=napiBash;
+Encoding=UTF-8
+
+[Desktop Action napiBash]
+Name=Pobierz napisy (napi-bash)
+Icon=document
+Exec=napi-bash -s=1 -- "%F"
+```
+
+## Nautilus (Gnome)
+### Jako akcja
+Przejdz do [FileManager-Actions](#filemanager-actions).
+
+### Jako skrypt
 Zrób link, np. poleceniem:
 ```bash
 ln -s "$(which napi-bash)" ~/.local/share/nautilus/scripts/
 ```
 Gotowe..
 
-## Nemo
-### Akcja
-Utwórz plik
-```bash
-$HOME/.local/share/nemo/actions/napi-bash.nemo_action
-```
-o następującej treści:
+## Nemo (Cinnamon)
+### Jako akcja FileManager-Actions
+Przejdz do [FileManager-Actions](#filemanager-actions).
+
+### Jako akcja Nemo
+Utwórz plik `~/.local/share/nemo/actions/napi-bash.nemo_action` o treści:
 ```ini
 [Nemo Action]
 Name=Pobierz napisy
@@ -33,8 +65,11 @@ Selection=Any
 Mimetypes=inode/directory;video/*;
 ```
 
+## Pcmanfm (LXDE)
+Przejdz do [FileManager-Actions](#filemanager-actions).
+
 ## Thunar
-### Czynność
+### Jako czynność
 Z menu wybierz **Edycja** i **Czynność**. W nowym oknie przyciśnij ikonę z plusem, zobaczysz okno o nazwie ***Nowa czynność***. Wystarczy że wstawisz:
 - Karta: ***Ogólne***
   - **Nazwa:** `Pobierz napisy`
@@ -58,3 +93,7 @@ s       Pobierz napisy
 > **Uwaga** | Pamiętaj by zrobić linię odstępu między pozycjami.
 
 Gotowe, teraz wystarczy że wciśniesz `F2` i literę `s`...
+
+
+## FileManager-Actions
+Zainstaluj pakiet [filemanager-actions](https://github.com/GNOME/filemanager-actions), uruchom aplikację `FileManager-Actions Configuration Tool` i zaimportuj [ten plik](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/napi-bash/62b2e80c-ea3c-4d22-bf7d-eed51851caa4.desktop)...
