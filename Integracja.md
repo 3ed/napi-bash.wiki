@@ -34,7 +34,7 @@ Encoding=UTF-8
 [Desktop Action napiBash]
 Name=Pobierz napisy (napi-bash)
 Icon=document
-Exec=napi-bash -s=1 -- "%F"
+Exec=napi-bash -s=1 -- %F
 ```
 
 ## Nautilus (Gnome)
@@ -57,7 +57,7 @@ Utwórz plik `~/.local/share/nemo/actions/napi-bash.nemo_action` o treści:
 ```ini
 [Nemo Action]
 Name=Pobierz napisy
-Comment=Pobierz napisy z NapiProjektu
+Comment=Pobierz napisy (napi-bash)
 
 Exec=napi-bash -s=1 -- "%F"
 Selection=Any
@@ -68,12 +68,12 @@ Mimetypes=inode/directory;video/*;
 ## Pcmanfm (LXDE)
 Przejdz do [FileManager-Actions](#filemanager-actions).
 
-## Thunar
+## Thunar (XFCE)
 ### Jako czynność
 Z menu wybierz **Edycja** i **Czynność**. W nowym oknie przyciśnij ikonę z plusem, zobaczysz okno o nazwie ***Nowa czynność***. Wystarczy że wstawisz:
 - Karta: ***Ogólne***
   - **Nazwa:** `Pobierz napisy`
-  - **Opis:** `Pobierz napisy z NapiProjektu`
+  - **Opis:** `Pobierz napisy (napi-bash)`
   - **Polecenie:** `napi-bash -s=1 -- %F`
   - **Ikona:** *(Wedle uznania)*
 - Karta: ***Wyświetlanie***
